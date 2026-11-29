@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekha Khatun &amp; Sahin Akter Sk — Nikah &amp; Wedding Invitation | 25.12.2026</title>
+  <meta name="description" content="In the Name of Allah, the Most Beneficent and the Most Merciful. Please join us to celebrate the Wedding of Rekha Khatun & Sahin Akter Sk on Friday, 25th December 2026 at Domkal Old BDO More, Murshidabad." />
+
+  <!-- WhatsApp & Social Preview Tags (Replace username/repo after hosting on GitHub) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rekha Khatun & Sahin Akter Sk — Wedding Invitation" />
+  <meta property="og:description" content="Friday, 25th December 2026 • Domkal Old BDO More, Near Life Line Nursing Home, Murshidabad." />
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/couple.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       THEME COLOR PALETTE (Islamic Emerald, Lantern Gold & Terracotta Rose)
+       ========================================================= */
+    :root {
+      --bg-ivory: #FBF7F0;           /* Warm Pearl Ivory */
+      --bg-card: #FFFDF9;            /* Crisp Cream Surface */
+      --bg-sand: #F3EAD9;            /* Soft Sand Tint */
+      --primary-emerald: #124E3B;    /* Royal Nikah Emerald */
+      --deep-emerald: #0B3528;       /* Deep Forest Emerald */
+      --accent-gold: #C89328;        /* Antique Lantern Gold */
+      --accent-gold-light: #F3D58D;  /* Soft Champagne Gold */
+      --accent-rose: #B55449;        /* Bridal Terracotta Rose */
+      --text-dark: #1D2822;          /* Deep Charcoal Green */
+      --text-muted: #5C665F;         /* Warm Slate Olive */
+      --border-gold: rgba(200, 147, 40, 0.45);
+      --shadow-soft: 0 18px 42px rgba(18, 78, 59, 0.11);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #EFE4D0 0%, #DFD0B5 100%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    /* Floating Golden Starlight Canvas */
+    #sparkle-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    /* Mobile-First Card Shell */
+    .invitation-shell {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--bg-ivory);
+      background-image:
+        radial-gradient(circle at 18% 8%, rgba(200, 147, 40, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 85% 32%, rgba(18, 78, 59, 0.07) 0%, transparent 48%),
+        radial-gradient(circle at 20% 82%, rgba(181, 84, 73, 0.07) 0%, transparent 45%);
+      box-shadow: 0 0 60px rgba(11, 53, 40, 0.20);
+      border-left: 1px solid var(--border-gold);
+      border-right: 1px solid var(--border-gold);
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    /* Ornamental Islamic Border Frame */
+    .inner-frame {
+      margin: 12px;
+      border: 1.5px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 0 18px 34px;
+      position: relative;
+    }
+
+    .inner-frame::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px dashed rgba(18, 78, 59, 0.22);
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
+    /* Hanging Golden Lanterns & Crescent Header SVG */
+    .lantern-header {
+      width: 100%;
+      max-width: 390px;
+      margin: 0 auto 4px;
+      display: block;
+    }
+
+    .sway-slow {
+      transform-origin: top center;
+      animation: lanternSway 5s ease-in-out infinite alternate;
+    }
+
+    .sway-delayed {
+      transform-origin: top center;
+      animation: lanternSway 6.2s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes lanternSway {
+      0% { transform: rotate(-2.2deg); }
+      100% { transform: rotate(2.2deg); }
+    }
+
+    /* Bismillah & Quranic Verse */
+    .bismillah-block {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .arabic-bismillah {
+      font-family: 'Amiri', Georgia, serif;
+      font-size: 25px;
+      color: var(--primary-emerald);
+      line-height: 1.4;
+      margin-bottom: 4px;
+    }
+
+    .english-bismillah {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      line-height: 1.5;
+    }
+
+    .quran-verse-card {
+      background: linear-gradient(135deg, rgba(18, 78, 59, 0.06), rgba(200, 147, 40, 0.08));
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 11px 14px;
+      margin: 12px auto 18px;
+      text-align: center;
+      max-width: 340px;
+    }
+
+    .verse-quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--primary-emerald);
+    }
+
+    .verse-ref {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--accent-rose);
+      margin-top: 2px;
+    }
+
+    /* Islamic Pointed Mehrab Arch Frame for Couple Photo */
+    .mehrab-wrap {
+      position: relative;
+      width: 248px;
+      height: 318px;
+      margin: 6px auto 22px;
+      padding: 7px;
+      border-radius: 135px 135px 22px 22px;
+      background: linear-gradient(160deg, var(--accent-gold), var(--primary-emerald), var(--accent-gold));
+      box-shadow: 0 18px 36px rgba(18, 78, 59, 0.22);
+      cursor: pointer;
+    }
+
+    .mehrab-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 128px 128px 16px 16px;
+      overflow: hidden;
+      background: var(--bg-sand);
+      position: relative;
+    }
+
+    .mehrab-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      animation: kenBurns 16s ease-in-out infinite alternate;
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.07); }
+    }
+
+    .photo-tap-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(11, 53, 40, 0.72);
+      color: #FFFDF9;
+      font-size: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+      letter-spacing: 0.05em;
+    }
+
+    /* Couple Names & Invite Copy */
+    .hero-text {
+      text-align: center;
+      padding: 0 4px;
+    }
+
+    .invite-intro {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-rose);
+      margin-bottom: 6px;
+    }
+
+    .couple-names {
+      font-family: 'Great Vibes', cursive;
+      font-size: 46px;
+      line-height: 1.15;
+      color: var(--primary-emerald);
+      text-shadow: 0 2px 10px rgba(200, 147, 40, 0.18);
+      margin: 4px 0 10px;
+    }
+
+    .couple-names .amp {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--accent-gold);
+      margin: 2px 0;
+    }
+
+    .invite-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      line-height: 1.5;
+      color: var(--text-dark);
+      max-width: 345px;
+      margin: 0 auto 18px;
+    }
+
+    /* Gilded Wedding Date Emblem */
+    .date-emblem {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      background: linear-gradient(135deg, #FFFDF9 0%, #F4EBD9 100%);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 18px;
+      padding: 14px 28px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .date-day {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent-rose);
+    }
+
+    .date-main {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary-emerald);
+      letter-spacing: 0.08em;
+      margin: 2px 0;
+    }
+
+    .date-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Ornamental Divider */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 26px 0;
+    }
+
+    .divider-line {
+      height: 1px;
+      flex: 1;
+      max-width: 95px;
+      background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+    }
+
+    .divider-star {
+      width: 10px;
+      height: 10px;
+      background: var(--primary-emerald);
+      border: 1.5px solid var(--accent-gold);
+      transform: rotate(45deg);
+    }
+
+    /* Section Headings */
+    .section-title {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 27px;
+      font-weight: 700;
+      color: var(--primary-emerald);
+      margin-bottom: 4px;
+    }
+
+    .section-sub {
+      text-align: center;
+      font-size: 11.5px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-rose);
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    /* Countdown Timer */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .count-box {
+      background: linear-gradient(160deg, var(--primary-emerald), var(--deep-emerald));
+      color: #FFFDF9;
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 14px;
+      padding: 12px 6px;
+      text-align: center;
+      box-shadow: 0 10px 22px rgba(18, 78, 59, 0.16);
+    }
+
+    .count-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent-gold-light);
+    }
+
+    .count-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-top: 5px;
+      opacity: 0.92;
+    }
+
+    .celebration-banner {
+      display: none;
+      text-align: center;
+      background: linear-gradient(135deg, var(--primary-emerald), var(--deep-emerald));
+      color: var(--accent-gold-light);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 16px;
+      padding: 16px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      font-weight: 600;
+    }
+
+    /* Ceremony & Venue Card */
+    .venue-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+    }
+
+    .event-pill {
+      display: inline-block;
+      background: rgba(181, 84, 73, 0.10);
+      color: var(--accent-rose);
+      border: 1px solid rgba(181, 84, 73, 0.28);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .schedule-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 4px;
+      border-bottom: 1px dashed rgba(200, 147, 40, 0.35);
+      font-size: 14px;
+    }
+
+    .schedule-row:last-of-type {
+      border-bottom: none;
+      margin-bottom: 12px;
+    }
+
+    .schedule-name {
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .schedule-time {
+      font-weight: 600;
+      color: var(--primary-emerald);
+    }
+
+    .venue-box {
+      background: var(--bg-ivory);
+      border-radius: 14px;
+      padding: 15px 12px;
+      margin: 12px 0 16px;
+      border: 1px solid rgba(200, 147, 40, 0.35);
+    }
+
+    .venue-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary-emerald);
+      margin-bottom: 4px;
+    }
+
+    .venue-address {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .venue-district {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-rose);
+    }
+
+    .btn-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 12px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary-emerald), var(--deep-emerald));
+      color: #FFFDF9;
+      box-shadow: 0 8px 18px rgba(18, 78, 59, 0.25);
+    }
+
+    .btn-secondary {
+      background: #FFFDF9;
+      color: var(--primary-emerald);
+      border: 1.5px solid var(--accent-gold);
+    }
+
+    /* Closing Dua & Blessing Card */
+    .closing-card {
+      background: linear-gradient(160deg, var(--primary-emerald) 0%, var(--deep-emerald) 100%);
+      color: #FFFDF9;
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 20px;
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: 0 16px 34px rgba(18, 78, 59, 0.22);
+    }
+
+    .dua-arabic {
+      font-family: 'Amiri', Georgia, serif;
+      font-size: 22px;
+      color: var(--accent-gold-light);
+      margin-bottom: 6px;
+    }
+
+    .closing-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-style: italic;
+      line-height: 1.5;
+      color: #FFF3D4;
+      margin-bottom: 12px;
+    }
+
+    .closing-note {
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(255, 253, 249, 0.88);
+      margin-bottom: 18px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #E5B44B, var(--accent-gold));
+      color: #16241D;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: none;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .footer-sign {
+      margin-top: 18px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 29px;
+      color: var(--accent-gold-light);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating Ambient Music Button */
+    .music-fab {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 40;
+      background: linear-gradient(135deg, var(--primary-emerald), var(--deep-emerald));
+      color: var(--accent-gold-light);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(11, 53, 40, 0.30);
+    }
+
+    .music-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+    }
+
+    .music-fab.playing .music-dot {
+      animation: pulseDot 1s infinite alternate;
+    }
+
+    @keyframes pulseDot {
+      from { transform: scale(0.8); opacity: 0.6; }
+      to { transform: scale(1.35); opacity: 1; }
+    }
+
+    /* Full-Screen Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 28, 22, 0.92);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 60;
+      backdrop-filter: blur(6px);
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 16px;
+      border: 2px solid var(--accent-gold);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-caption {
+      color: var(--accent-gold-light);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-style: italic;
+      margin-top: 12px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--primary-emerald);
+      color: #FFFDF9;
+      border: 1.5px solid var(--accent-gold);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--deep-emerald);
+      color: var(--accent-gold-light);
+      border: 1px solid var(--accent-gold);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 50;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Golden Starlight Canvas -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <main class="invitation-shell">
+    <div class="inner-frame">
+
+      <!-- Hanging Golden Lanterns & Crescent Moon SVG -->
+      <svg class="lantern-header" viewBox="0 0 380 105" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#E8BE5A" />
+            <stop offset="50%" stop-color="#C89328" />
+            <stop offset="100%" stop-color="#9A6D14" />
+          </linearGradient>
+        </defs>
+        <!-- Left Lantern -->
+        <g class="sway-slow">
+          <line x1="65" y1="0" x2="65" y2="38" stroke="url(#goldGrad)" stroke-width="1.5" />
+          <path d="M53 46 L65 36 L77 46 Z" fill="url(#goldGrad)" />
+          <rect x="55" y="46" width="20" height="24" rx="3" stroke="url(#goldGrad)" stroke-width="1.8" fill="#FFF7E2" />
+          <circle cx="65" cy="58" r="4" fill="#E8BE5A" />
+          <path d="M53 70 L77 70 L65 78 Z" fill="url(#goldGrad)" />
+        </g>
+        <!-- Crescent Moon & Star -->
+        <g class="sway-delayed">
+          <line x1="145" y1="0" x2="145" y2="26" stroke="url(#goldGrad)" stroke-width="1.3" />
+          <path d="M148 27 A16 16 0 1 0 160 51 A12 12 0 1 1 148 27 Z" fill="url(#goldGrad)" />
+          <polygon points="159,33 161,37 165,37 162,40 163,44 159,41 155,44 156,40 153,37 157,37" fill="#C89328" />
+        </g>
+        <!-- Center Tall Lantern -->
+        <g class="sway-slow">
+          <line x1="232" y1="0" x2="232" y2="22" stroke="url(#goldGrad)" stroke-width="1.6" />
+          <path d="M217 33 Q232 18 247 33 Z" fill="url(#goldGrad)" />
+          <rect x="219" y="33" width="26" height="32" rx="4" stroke="url(#goldGrad)" stroke-width="2" fill="#FFF7E2" />
+          <circle cx="232" cy="49" r="5.5" fill="#E8BE5A" />
+          <path d="M217 65 L247 65 L232 76 Z" fill="url(#goldGrad)" />
+        </g>
+        <!-- Right Lantern -->
+        <g class="sway-delayed">
+          <line x1="315" y1="0" x2="315" y2="42" stroke="url(#goldGrad)" stroke-width="1.5" />
+          <path d="M304 50 L315 41 L326 50 Z" fill="url(#goldGrad)" />
+          <rect x="306" y="50" width="18" height="22" rx="3" stroke="url(#goldGrad)" stroke-width="1.8" fill="#FFF7E2" />
+          <circle cx="315" cy="61" r="3.8" fill="#E8BE5A" />
+          <path d="M304 72 L326 72 L315 79 Z" fill="url(#goldGrad)" />
+        </g>
+      </svg>
+
+      <!-- 1. BISMILLAH & QURANIC VERSE -->
+      <header class="bismillah-block reveal">
+        <div class="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+        <p class="english-bismillah">In the Name of Allah, the Most Beneficent and the Most Merciful</p>
+
+        <div class="quran-verse-card">
+          <p class="verse-quote">&ldquo;And We created you in pairs.&rdquo;</p>
+          <p class="verse-ref">&mdash; Surah An-Naba (78:8)</p>
+        </div>
+      </header>
+
+      <!-- Couple Portrait inside Islamic Mehrab Arch -->
+      <div class="mehrab-wrap reveal" onclick="openLightbox('WhatsApp Image 2026-11-29 at 6.43.18 PM.jpeg', 'Rekha Khatun & Sahin Akter Sk')">
+        <div class="mehrab-inner">
+          <img
+            src="WhatsApp Image 2026-11-29 at 6.43.18 PM.jpeg"
+            alt="Rekha Khatun and Sahin Akter Sk"
+            onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='couple.jpg';}else{this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22520%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F3EAD9%22/><text x=%2250%25%22 y=%2247%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22%23124E3B%22 text-anchor=%22middle%22>Rekha %26 Sahin</text><text x=%2250%25%22 y=%2253%25%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%235C665F%22 text-anchor=%22middle%22>Place couple.jpg in same folder</text></svg>';}"
+          />
+          <span class="photo-tap-hint">Tap to view</span>
+        </div>
+      </div>
+
+      <!-- Couple Names & Wedding Date -->
+      <section class="hero-text reveal">
+        <p class="invite-intro">Please Join Us to Celebrate the Wedding of</p>
+        <h1 class="couple-names">
+          Rekha Khatun
+          <span class="amp">&amp;</span>
+          Sahin Akter Sk
+        </h1>
+        <p class="invite-lead">
+          Together with our parents &amp; families, we cordially request the honour of your presence and duas on the auspicious occasion of our <strong>Nikah &amp; Wedding Ceremony</strong>
+        </p>
+
+        <!-- Date Emblem: Friday, 25th December 2026 -->
+        <div class="date-emblem">
+          <span class="date-day">Friday</span>
+          <span class="date-main">25 • 12 • 2026</span>
+          <span class="date-sub">25th December 2026 &nbsp;|&nbsp; 7:00 PM Onwards</span>
+        </div>
+      </section>
+
+      <div class="divider reveal">
+        <span class="divider-line"></span>
+        <span class="divider-star"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- 2. LIVE COUNTDOWN SECTION -->
+      <section class="reveal">
+        <h2 class="section-title">Counting Down to Nikah</h2>
+        <p class="section-sub">Save the Date • 25 December 2026</p>
+
+        <div id="countdown-grid" class="countdown-grid">
+          <div class="count-box">
+            <div id="cd-days" class="count-num">00</div>
+            <div class="count-label">Days</div>
+          </div>
+          <div class="count-box">
+            <div id="cd-hours" class="count-num">00</div>
+            <div class="count-label">Hours</div>
+          </div>
+          <div class="count-box">
+            <div id="cd-mins" class="count-num">00</div>
+            <div class="count-label">Mins</div>
+          </div>
+          <div class="count-box">
+            <div id="cd-secs" class="count-num">00</div>
+            <div class="count-label">Secs</div>
+          </div>
+        </div>
+
+        <div id="celebration-banner" class="celebration-banner">
+          25 December 2026 • Barakallahu Lakuma!
+        </div>
+      </section>
+
+      <div class="divider reveal">
+        <span class="divider-line"></span>
+        <span class="divider-star"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- 3. CEREMONY SCHEDULE & VENUE -->
+      <section class="reveal">
+        <h2 class="section-title">Ceremony &amp; Venue</h2>
+        <p class="section-sub">Join Us in Prayer &amp; Celebration</p>
+
+        <div class="venue-card">
+          <span class="event-pill">Wedding Programme</span>
+
+          <div class="schedule-row">
+            <span class="schedule-name">Arrival of Baraat &amp; Welcome</span>
+            <span class="schedule-time">7:00 PM</span>
+          </div>
+          <div class="schedule-row">
+            <span class="schedule-name">Nikah Ceremony &amp; Dua</span>
+            <span class="schedule-time">8:00 PM</span>
+          </div>
+          <div class="schedule-row">
+            <span class="schedule-name">Wedding Feast (Dawat)</span>
+            <span class="schedule-time">8:45 PM</span>
+          </div>
+
+          <div class="venue-box">
+            <h3 class="venue-title">Domkal Old BDO More</h3>
+            <p class="venue-address">
+              Near Life Line Nursing Home,<br />
+              Domkal, Murshidabad, West Bengal
+            </p>
+            <span class="venue-district">Murshidabad</span>
+          </div>
+
+          <div class="btn-group">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=Domkal+Old+BDO+More+Near+Life+Line+Nursing+Home+Murshidabad"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              &#128205; Google Maps
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rekha+Khatun+%26+Sahin+Akter+Sk+Wedding&dates=20261225T133000Z/20261225T173000Z&details=In+the+Name+of+Allah%2C+join+us+to+celebrate+the+Wedding+of+Rekha+Khatun+%26+Sahin+Akter+Sk+on+Friday%2C+25th+December+2026.&location=Domkal+Old+BDO+More%2C+Near+Life+Line+Nursing+Home%2C+Murshidabad"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              &#128197; Save Date
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider reveal">
+        <span class="divider-line"></span>
+        <span class="divider-star"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- 4. CLOSING DUA & SHARE CARD -->
+      <footer class="closing-card reveal">
+        <div class="dua-arabic" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div>
+        <p class="closing-quote">
+          &ldquo;May Allah bless you both, shower His blessings upon you, and unite you together in goodness.&rdquo;
+        </p>
+        <p class="closing-note">
+          Your presence and heartfelt duas will make our celebration truly blessed on <strong>Friday, 25th December 2026</strong>.
+        </p>
+        <button class="btn-gold" onclick="shareInvitation()">
+          &#10024; Share Invitation
+        </button>
+        <div class="footer-sign">Rekha &amp; Sahin</div>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="Couple portrait" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <!-- Ambient Music Toggle Button -->
+  <button id="music-btn" class="music-fab" onclick="toggleMusic()" aria-label="Toggle music">
+    <span class="music-dot"></span>
+    <span id="music-label">Play Music</span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Invitation link copied!</div>
+
+  <script>
+    /* =========================================================
+       1. LIVE COUNTDOWN TIMER FOR FRIDAY, 25 DEC 2026 (7:00 PM IST)
+       ========================================================= */
+    const targetDate = new Date("2026-12-25T19:00:00+05:30").getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        document.getElementById("countdown-grid").style.display = "none";
+        document.getElementById("celebration-banner").style.display = "block";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /* =========================================================
+       2. SCROLL REVEAL ANIMATIONS
+       ========================================================= */
+    const revealElements = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealElements.forEach((el) => observer.observe(el));
+
+    /* =========================================================
+       3. PHOTO LIGHTBOX VIEWER
+       ========================================================= */
+    function openLightbox(src, caption) {
+      const box = document.getElementById("lightbox");
+      const img = document.getElementById("lightbox-img");
+      img.onerror = function () {
+        if (!this.dataset.tried) {
+          this.dataset.tried = "1";
+          this.src = "couple.jpg";
+        }
+      };
+      img.src = src;
+      document.getElementById("lightbox-caption").textContent = caption;
+      box.classList.add("open");
+    }
+
+    function closeLightbox(event) {
+      if (event.target.id === "lightbox" || event.target.classList.contains("lightbox-close")) {
+        document.getElementById("lightbox").classList.remove("open");
+      }
+    }
+
+    /* =========================================================
+       4. SHARE INVITATION BUTTON
+       ========================================================= */
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    async function shareInvitation() {
+      const shareData = {
+        title: "Rekha Khatun & Sahin Akter Sk — Wedding Invitation",
+        text: "In the Name of Allah, please join us to celebrate the Wedding of Rekha Khatun & Sahin Akter Sk on Friday, 25th December 2026 at Domkal Old BDO More, Murshidabad.",
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+        } catch (err) {
+          /* User cancelled share sheet */
+        }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
+        showToast("Invitation message copied to clipboard!");
+      } else {
+        showToast("Save & share this page link with your guests!");
+      }
+    }
+
+    /* =========================================================
+       5. FLOATING GOLDEN STARLIGHT & EMERALD SPARKLES
+       ========================================================= */
+    const canvas = document.getElementById("sparkle-canvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    const colors = [
+      "rgba(200, 147, 40, 0.55)",  /* Lantern Gold */
+      "rgba(232, 190, 90, 0.48)",  /* Warm Champagne */
+      "rgba(18, 78, 59, 0.28)"     /* Soft Emerald */
+    ];
+
+    for (let i = 0; i < 28; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        size: 2.5 + Math.random() * 4.5,
+        speedY: 0.35 + Math.random() * 0.75,
+        speedX: -0.25 + Math.random() * 0.5,
+        angle: Math.random() * Math.PI * 2,
+        spin: -0.02 + Math.random() * 0.04,
+        color: colors[i % colors.length],
+        isDiamond: i % 2 === 0
+      });
+    }
+
+    function animateSparkles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p) => {
+        p.y += p.speedY;
+        p.x += p.speedX + Math.sin(p.angle) * 0.25;
+        p.angle += p.spin;
+
+        if (p.y > canvas.height + 10) {
+          p.y = -10;
+          p.x = Math.random() * canvas.width;
+        }
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.angle);
+        ctx.fillStyle = p.color;
+
+        if (p.isDiamond) {
+          ctx.beginPath();
+          ctx.moveTo(0, -p.size);
+          ctx.lineTo(p.size * 0.65, 0);
+          ctx.lineTo(0, p.size);
+          ctx.lineTo(-p.size * 0.65, 0);
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      });
+      requestAnimationFrame(animateSparkles);
+    }
+    animateSparkles();
+
+    /* =========================================================
+       6. BUILT-IN SOFT AMBIENT MELODY (NO EXTERNAL MP3 NEEDED)
+       ========================================================= */
+    let audioCtx = null;
+    let musicInterval = null;
+    let isPlaying = false;
+    const melody = [440.0, 523.25, 659.25, 587.33, 523.25, 659.25, 783.99, 659.25];
+    let noteIndex = 0;
+
+    function playNote(freq) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.04, audioCtx.currentTime + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.15);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 1.2);
+    }
+
+    function toggleMusic() {
+      const btn = document.getElementById("music-btn");
+      const label = document.getElementById("music-label");
+
+      if (!isPlaying) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        isPlaying = true;
+        btn.classList.add("playing");
+        label.textContent = "Pause Music";
+        playNote(melody[noteIndex++ % melody.length]);
+        musicInterval = setInterval(() => {
+          playNote(melody[noteIndex++ % melody.length]);
+        }, 780);
+      } else {
+        isPlaying = false;
+        btn.classList.remove("playing");
+        label.textContent = "Play Music";
+        clearInterval(musicInterval);
+        if (audioCtx) {
+          audioCtx.close();
+          audioCtx = null;
+        }
+      }
+    }
+  </script>
+</body>
+</html>
